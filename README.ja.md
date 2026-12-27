@@ -14,7 +14,7 @@
 | **できること** | ポートレート1枚と短い台本または音声から、解説、告知、研修、商品紹介に使えるトーキングアバター動画を作ります。 |
 | **モデル** | MiniMax Speech 2.8 HD、MiniMax Speech 2.8 Turbo、Doubao Seed TTS 3.0、Doubao Seed TTS 2.0、ElevenLabs v4 Turbo、ElevenLabs v4、Wan 3.0 Video、Wan 2.7、MiniMax H3、HappyHorse 1.1、Seedance 2.0 Mini、Seedance 2.0 Fast、Seedance 2.0、Wan 3.0 Video Prime、Seedance 2.5、HappyWan、HappyWan Prime |
 | **動作要件** | Python 3.10 以上と、`SKILL.md` を読み込めるエージェント |
-| **費用** | インストールは無料。生成のたびに Beatra アカウントのクレジットを消費しますが、課金されるのは、その生成を明示的に依頼したとき、または確認カードを承認したときだけです。 |
+| **費用** | インストールは無料。新規 Beatra アカウントには有効期限なしの初期クレジット 600 が付与されます（カード登録不要）。自動更新なしの買い切り制：Starter $9.90（17,000 クレジット・30 日間）または有効期限なしの追加パック $5（7,500 クレジット）から。課金は、その生成を明示的に依頼したとき、または価格カードを承認したときのみ実行されます。 |
 | **対応エージェント** | Claude Code、Cursor、Codex、Windsurf、Cline、OpenClaw |
 
 <p align="center"><img src="assets/hero.webp" width="800" alt="架空のプレゼンターのポートレート（左）と、それを元に短い英語の合成音声で動かしたトーキングアバター動画の 1 フレーム（右）。Beatra AI で生成。"></p>
@@ -28,6 +28,12 @@
 このリポジトリは [beatra-ai/beatra-skills](https://github.com/beatra-ai/beatra-skills/tree/main/skills/talking-avatar-video) から自動的に公開されています。問題の報告はそちらへお願いします。
 
 ## インストール
+
+Beatra のリモート MCP サーバーに直接接続する場合（標準 MCP OAuth によるブラウザサインイン、または SSH／コンテナ向けの[デバイス認証](https://docs.beatra.ai/ja/docs/agent-connect?utm_source=github&utm_medium=flagship&utm_campaign=talking-avatar-video-skill)）：
+
+```bash
+claude mcp add --transport http beatra https://mcp.beatra.ai/mcp
+```
 
 [`skills`](https://skills.sh) CLI を使う場合：
 
